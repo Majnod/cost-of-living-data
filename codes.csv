@@ -1,0 +1,113 @@
+dimension,code,label
+category,A01,Actual individual consumption
+category,A0101,Food and non-alcoholic beverages
+category,A010101,Food
+category,A01010101,Cereals and cereal products
+category,A01010102,"Live animals, meat and other parts of slaughtered land animals"
+category,A01010103,Fish and other seafood
+category,A01010104,"Milk, other dairy products and eggs"
+category,A01010105,Oils and fats
+category,A01010106,Fruits and nuts
+category,A01010107,"Vegetables, tubers, plantains, cooking bananas and pulses"
+category,A01010108,"Sugar, confectionery and desserts"
+category,A01010109,Ready-made food and other food products n.e.c.
+category,A010102,Non-alcoholic beverages
+category,A0102,"Alcoholic beverages, tobacco and narcotics"
+category,A010201,Alcoholic beverages
+category,A010203,Tobacco
+category,A0103,Clothing and footwear
+category,A010301,Clothing
+category,A010302,Footwear
+category,A0104,"Housing, water, electricity, gas and other fuels"
+category,A010405,"Electricity, gas and other fuels"
+category,A0105,"Furnishings, household equipment and routine household maintenance"
+category,A010501,"Furniture, furnishings and loose carpets (prices only)"
+category,A010503,Households appliances
+category,A0106,Health
+category,A010603,Inpatient care services
+category,A0107,Transport
+category,A010701,Purchase of vehicles
+category,A010702,Fuels and lubricants for personal transport equipment (ND)
+category,A010703,Passenger transport services
+category,A0108,Information and communication
+category,A010801,Information and communication equipment
+category,A0109,"Recreation, sport and culture"
+category,A0110,Education services
+category,A0111,Restaurants and accommodation services
+category,A0112,Miscellaneous goods and services
+category,A04,Actual collective consumption
+category,A05,Gross fixed capital formation
+category,A0501,Machinery and equipment
+category,A050101,Metal products and equipment (excl. electrical and optical)
+category,A050102,Electrical and optical equipment
+category,A050103,Transport equipment
+category,A0502,Construction
+category,A050201,Residential buildings
+category,A050202,Non-residential buildings
+category,A050203,Civil engineering works
+category,A0503,Software
+category,E01,Final consumption expenditure
+category,E011,Household final consumption expenditure
+category,E012,Government final consumption expenditure
+category,E0121,Collective consumption expenditure
+category,E0122,Individual consumption expenditure
+category,GDP,Gross domestic product
+category,P01,Total goods
+category,P0101,Consumer goods
+category,P010101,Non-durable
+category,P010102,Semi-durable
+category,P010103,Durable goods
+category,P0102,Capital goods
+category,P02,Total services
+category,P0201,Consumer services
+category,P0202,Government services
+category,P020201,Collective services
+category,P020202,Individual services
+country,AL,Albania
+country,AT,Austria
+country,BA,Bosnia and Herzegovina
+country,BE,Belgium
+country,BG,Bulgaria
+country,CH,Switzerland
+country,CY,Cyprus
+country,CZ,Czechia
+country,DE,Germany
+country,DK,Denmark
+country,EA20,Euro area - 20 countries (2023-2025)
+country,EE,Estonia
+country,EL,Greece
+country,ES,Spain
+country,EU27_2020,European Union - 27 countries (from 2020)
+country,FI,Finland
+country,FR,France
+country,HR,Croatia
+country,HU,Hungary
+country,IE,Ireland
+country,IS,Iceland
+country,IT,Italy
+country,JP,Japan
+country,LT,Lithuania
+country,LU,Luxembourg
+country,LV,Latvia
+country,ME,Montenegro
+country,MK,North Macedonia
+country,MT,Malta
+country,NL,Netherlands
+country,NO,Norway
+country,PL,Poland
+country,PT,Portugal
+country,RO,Romania
+country,RS,Serbia
+country,SE,Sweden
+country,SI,Slovenia
+country,SK,Slovakia
+country,TR,Turkiye
+country,UK,United Kingdom
+country,US,United States
+flag,e,estimated
+flag,p,provisional
+measure,EXP_EUR_HAB,Nominal expenditure per inhabitant (in euro)
+measure,EXP_NAC_PC_GDP,Nominal expenditure as a percentage of GDP (GDP=100)
+measure,PLI_EU27_2020,Price level indices (EU27_2020=100)
+measure,PPP_EU27_2020,Purchasing power parities (EU27_2020=1)
+measure,VI_PPS_EU27_2020_HAB,Volume indices of real expenditure per capita (in PPS_EU27_2020=100)
